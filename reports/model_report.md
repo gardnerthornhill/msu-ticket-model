@@ -1,6 +1,6 @@
 # Mississippi State Attendance Model
 
-Generated 2026-11-20.
+Generated 2026-11-21.
 
 ## Data
 
