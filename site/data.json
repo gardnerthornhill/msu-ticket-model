@@ -5,8 +5,8 @@
  "venue": "Davis Wade Stadium",
  "capacity": 60417,
  "interval": 0.8,
- "generated": "2026-12-05",
- "trained": "2026-12-05",
+ "generated": "2026-12-06",
+ "trained": "2026-12-06",
  "seasons": [
   2023,
   2024,
@@ -112,7 +112,7 @@
     "pred": 52169,
     "lo": 48136,
     "hi": 56201,
-    "p_sellout": 0.007160615678698465
+    "p_sellout": 0.007160615678698454
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -187,8 +187,8 @@
       "value": 0.7193143900079262,
       "display": "$31, 2.1\u00d7 the season median",
       "mean_display": "0.99\u00d7 the season reference",
-      "contribution": 4479.1165519046435,
-      "weight": 6165.034560153071
+      "contribution": 4479.116551904644,
+      "weight": 6165.034560153072
      }
     ],
     "total": 57921.74813085201,
@@ -286,7 +286,7 @@
     "pred": 47860,
     "lo": 43631,
     "hi": 52088,
-    "p_sellout": 0.0005058979500356261
+    "p_sellout": 0.0005058979500356279
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -462,7 +462,7 @@
     "pred": 60417,
     "lo": 58930,
     "hi": 60417,
-    "p_sellout": 0.8059611162800233
+    "p_sellout": 0.8059611162800215
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -479,11 +479,11 @@
       "value": 1.4284619119143125,
       "display": "$63, 4.2\u00d7 the season median",
       "mean_display": "0.96\u00d7 the season reference",
-      "contribution": 9934.542710734155,
-      "weight": 6744.398009790588
+      "contribution": 9934.542710734142,
+      "weight": 6744.39800979058
      }
     ],
-    "total": 63359.91113178678,
+    "total": 63359.911131786765,
     "capped": true
    },
    "notes": []
@@ -517,19 +517,19 @@
    "tier": "tier1",
    "tier_label": "Schedule-only model",
    "forecast": {
-    "pred": 50117,
-    "lo": 45154,
-    "hi": 55081,
-    "p_sellout": 0.006170733269098777
+    "pred": 50123,
+    "lo": 45161,
+    "hi": 55086,
+    "p_sellout": 0.006184596527866918
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
    "forecast_date": null,
-   "error": 1393,
+   "error": 1399,
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52936.708333327464,
+    "baseline": 52936.70833332716,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -537,8 +537,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4177.676039405721,
-      "weight": 9114.929540521574
+      "contribution": -4177.891174174148,
+      "weight": 9115.398925470869
      },
      {
       "feature": "opp_elo",
@@ -546,8 +546,8 @@
       "value": 660.0,
       "display": "660",
       "mean_display": "1,539",
-      "contribution": 10914.92857203682,
-      "weight": -12.410967249200915
+      "contribution": 10922.92141754633,
+      "weight": -12.420055622358078
      },
      {
       "feature": "opp_sp",
@@ -555,11 +555,11 @@
       "value": -43.0,
       "display": "-43.0",
       "mean_display": "+3.3",
-      "contribution": -9556.558223194188,
-      "weight": 206.2010225268907
+      "contribution": -9558.341639787659,
+      "weight": 206.23950315104184
      }
     ],
-    "total": 50117.40264276438,
+    "total": 50123.39693691168,
     "capped": false
    },
    "notes": [
@@ -597,9 +597,9 @@
    "tier_label": "Schedule-only model",
    "forecast": {
     "pred": 47857,
-    "lo": 43238,
-    "hi": 52476,
-    "p_sellout": 0.0008865836416533446
+    "lo": 43239,
+    "hi": 52475,
+    "p_sellout": 0.0008847946562029828
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -608,7 +608,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52991.37500000133,
+    "baseline": 52991.374999999185,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -616,8 +616,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4052.473214750723,
-      "weight": 8841.759741274305
+      "contribution": -4052.2870267132794,
+      "weight": 8841.353512828973
      },
      {
       "feature": "opp_elo",
@@ -625,8 +625,8 @@
       "value": 1524.0,
       "display": "1,524",
       "mean_display": "1,503",
-      "contribution": -239.3768717599872,
-      "weight": -11.653235136388787
+      "contribution": -239.49273373139894,
+      "weight": -11.658875475767857
      },
      {
       "feature": "opp_sp",
@@ -634,11 +634,11 @@
       "value": -2.5,
       "display": "-2.5",
       "mean_display": "+1.7",
-      "contribution": -842.233430487087,
-      "weight": 202.5411055279568
+      "contribution": -842.2971787418342,
+      "weight": 202.55643576957937
      }
     ],
-    "total": 47857.29148300354,
+    "total": 47857.298060812675,
     "capped": false
    },
    "notes": []
@@ -673,9 +673,9 @@
    "tier_label": "Schedule-only model",
    "forecast": {
     "pred": 52123,
-    "lo": 47388,
-    "hi": 56857,
-    "p_sellout": 0.015454546941498398
+    "lo": 47390,
+    "hi": 56856,
+    "p_sellout": 0.015433389528929984
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -684,7 +684,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52897.91666666866,
+    "baseline": 52897.916666667064,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -692,8 +692,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -3960.110491927941,
-      "weight": 8640.241073297326
+      "contribution": -3959.82355655061,
+      "weight": 8639.61503247406
      },
      {
       "feature": "opp_elo",
@@ -701,8 +701,8 @@
       "value": 1485.0,
       "display": "1,485",
       "mean_display": "1,505",
-      "contribution": 257.51724777504165,
-      "weight": -12.822435573861043
+      "contribution": 257.6032496137955,
+      "weight": -12.826717823093603
      },
      {
       "feature": "opp_sp",
@@ -710,11 +710,11 @@
       "value": 13.8,
       "display": "+13.8",
       "mean_display": "+1.0",
-      "contribution": 2927.2886146434053,
-      "weight": 228.3228038720888
+      "contribution": 2927.039139411814,
+      "weight": 228.30334529048923
      }
     ],
-    "total": 52122.61203715916,
+    "total": 52122.735499142065,
     "capped": false
    },
    "notes": []
@@ -808,19 +808,19 @@
    "tier": "tier1",
    "tier_label": "Schedule-only model",
    "forecast": {
-    "pred": 51288,
-    "lo": 46678,
-    "hi": 55899,
-    "p_sellout": 0.008127106972050002
+    "pred": 51289,
+    "lo": 46679,
+    "hi": 55898,
+    "p_sellout": 0.008116905589113987
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
    "forecast_date": null,
-   "error": 1985,
+   "error": 1986,
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52912.58333332722,
+    "baseline": 52912.58333332565,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -828,8 +828,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -3974.8730564804473,
-      "weight": 8672.450305048249
+      "contribution": -3974.6115626181995,
+      "weight": 8671.879772985163
      },
      {
       "feature": "opp_elo",
@@ -837,8 +837,8 @@
       "value": 1490.0,
       "display": "1,490",
       "mean_display": "1,505",
-      "contribution": 183.71769849444016,
-      "weight": -12.350769646685052
+      "contribution": 183.7896654091051,
+      "weight": -12.355607758595301
      },
      {
       "feature": "opp_sp",
@@ -846,11 +846,11 @@
       "value": 11.0,
       "display": "+11.0",
       "mean_display": "+1.1",
-      "contribution": 2166.9757112256348,
-      "weight": 218.79435031306366
+      "contribution": 2166.9250541046704,
+      "weight": 218.7892355848216
      }
     ],
-    "total": 51288.403686566846,
+    "total": 51288.686490221226,
     "capped": false
    },
    "notes": []
@@ -884,19 +884,19 @@
    "tier": "tier1",
    "tier_label": "Schedule-only model",
    "forecast": {
-    "pred": 49858,
-    "lo": 45393,
-    "hi": 54323,
-    "p_sellout": 0.002611787179335715
+    "pred": 49861,
+    "lo": 45397,
+    "hi": 54325,
+    "p_sellout": 0.00261307217554872
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
    "forecast_date": null,
-   "error": 1241,
+   "error": 1244,
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52941.16666666526,
+    "baseline": 52941.16666666485,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -904,8 +904,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4097.429651355478,
-      "weight": 8939.846512048316
+      "contribution": -4097.264527390385,
+      "weight": 8939.486241579023
      },
      {
       "feature": "opp_elo",
@@ -913,8 +913,8 @@
       "value": 1025.0,
       "display": "1,025",
       "mean_display": "1,524",
-      "contribution": 6051.6292470154285,
-      "weight": -12.121440655013377
+      "contribution": 6054.958676772373,
+      "weight": -12.128109517821478
      },
      {
       "feature": "opp_sp",
@@ -922,11 +922,11 @@
       "value": -21.9,
       "display": "-21.9",
       "mean_display": "+2.5",
-      "contribution": -5037.227774213723,
-      "weight": 206.72617404433885
+      "contribution": -5037.84308799886,
+      "weight": 206.75142632006265
      }
     ],
-    "total": 49858.13848811149,
+    "total": 49861.017728047984,
     "capped": false
    },
    "notes": []
@@ -1023,7 +1023,7 @@
     "pred": 51480,
     "lo": 47434,
     "hi": 55525,
-    "p_sellout": 0.004518886523042897
+    "p_sellout": 0.004518886523042868
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -1040,8 +1040,8 @@
       "value": -0.3409265869705931,
       "display": "$32, 71% of the season median",
       "mean_display": "1.05\u00d7 the season reference",
-      "contribution": -2451.2976935142306,
-      "weight": 6293.324106309933
+      "contribution": -2451.2976935142315,
+      "weight": 6293.324106309935
      }
     ],
     "total": 51479.54441174897,
@@ -1159,11 +1159,11 @@
       "value": -1.408767216971949,
       "display": "$11, 24% of the season median",
       "mean_display": "1.11\u00d7 the season reference",
-      "contribution": -9903.465928073323,
-      "weight": 6543.202000337206
+      "contribution": -9903.465928073321,
+      "weight": 6543.202000337205
      }
     ],
-    "total": 44290.79722982144,
+    "total": 44290.797229821444,
     "capped": false
    },
    "notes": []
@@ -1200,7 +1200,7 @@
     "pred": 58070,
     "lo": 54002,
     "hi": 60417,
-    "p_sellout": 0.2261763287542081
+    "p_sellout": 0.22617632875420807
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -1423,7 +1423,7 @@
    "ranked": 0,
    "ap_rank": null,
    "elo": 1177.0,
-   "sp": -23.6,
+   "sp": -23.7,
    "conf_game": 0,
    "rel_log_price": -0.4700036292457357,
    "tier": "tier2",
@@ -1483,7 +1483,7 @@
    "ranked": 1,
    "ap_rank": 19,
    "elo": 1690.0,
-   "sp": 10.4,
+   "sp": 10.3,
    "conf_game": 1,
    "rel_log_price": -0.20763936477824485,
    "tier": "tier2",
@@ -1543,7 +1543,7 @@
    "ranked": 1,
    "ap_rank": 7,
    "elo": 1929.0,
-   "sp": 23.6,
+   "sp": 23.8,
    "conf_game": 1,
    "rel_log_price": 0.9808292530117257,
    "tier": "tier2",
@@ -1719,7 +1719,7 @@
    "ranked": 0,
    "ap_rank": null,
    "elo": 1618.0,
-   "sp": 10.5,
+   "sp": 10.6,
    "conf_game": 1,
    "rel_log_price": 0.48550781578170055,
    "tier": "tier2",
@@ -1777,7 +1777,7 @@
    "ranked": 0,
    "ap_rank": null,
    "elo": 804.0,
-   "sp": -39.4,
+   "sp": -39.6,
    "conf_game": 0,
    "rel_log_price": -1.09861228866811,
    "tier": "tier2",
@@ -1786,7 +1786,7 @@
     "pred": 46649,
     "lo": 42519,
     "hi": 50779,
-    "p_sellout": 0.0001598208568883368
+    "p_sellout": 0.00015982085688833757
    },
    "forecast_kind": "current",
    "forecast_recorded_at": null,
@@ -1812,14 +1812,14 @@
    },
    "notes": [
     "No Elo; imputed 804.0.",
-    "No SP+; imputed -39.4."
+    "No SP+; imputed -39.6."
    ]
   }
  ],
  "track": {
   "n": 25,
-  "rmse": 2497.656909985837,
-  "mae": 1831.8,
+  "rmse": 2497.882535268622,
+  "mae": 1832.2,
   "inside": 22,
   "inside_rate": 0.88,
   "priced": 20,
@@ -1833,25 +1833,25 @@
     "opp_elo",
     "opp_sp"
    ],
-   "intercept": 66385.00568555518,
+   "intercept": 66393.42099238784,
    "coef": {
-    "opp_ranked": 8926.94392351932,
-    "opp_elo": -11.866529651771629,
-    "opp_sp": 205.0416975000534
+    "opp_ranked": 8926.51699658346,
+    "opp_elo": -11.872010335566168,
+    "opp_sp": 205.0531077121938
    },
    "stderr": {
-    "const": 7862.2483555979325,
-    "opp_ranked": 1928.5478976230302,
-    "opp_elo": 5.543895203020788,
-    "opp_sp": 89.19391316780715
+    "const": 7858.650901807352,
+    "opp_ranked": 1928.0648405919285,
+    "opp_elo": 5.541277790588188,
+    "opp_sp": 89.10874482599348
    },
-   "resid_se": 3125.930806729847,
+   "resid_se": 3125.294983374384,
    "df_resid": 21,
    "n": 25,
    "means": {
     "opp_ranked": 0.44,
     "opp_elo": 1504.28,
-    "opp_sp": 1.4920000000000002
+    "opp_sp": 1.492
    },
    "range": {
     "opp_ranked": [
@@ -1868,11 +1868,11 @@
     ]
    },
    "swing": {
-    "opp_ranked": 8926.94392351932,
-    "opp_elo": -16601.27498282851,
-    "opp_sp": 14496.448013253776
+    "opp_ranked": 8926.51699658346,
+    "opp_elo": -16608.94245945707,
+    "opp_sp": 14497.254715252102
    },
-   "baseline": 52768.200000006735,
+   "baseline": 52768.20000000568,
    "labels": {
     "opp_ranked": "Opponent ranked in the AP Top 25",
     "opp_elo": "Opponent Elo rating",
@@ -1936,9 +1936,9 @@
    "n": 25
   },
   "Tier 1 (all rows)": {
-   "rmse": 3236.6395954645077,
-   "mae": 2639.5357549092214,
-   "r2": 0.5896704917613202,
+   "rmse": 3236.113211587728,
+   "mae": 2640.2146386714103,
+   "r2": 0.5898039470116394,
    "n": 25
   },
   "Season mean (priced rows)": {
@@ -1948,9 +1948,9 @@
    "n": 20
   },
   "Price only (priced rows)": {
-   "rmse": 3625.438489873428,
-   "mae": 2951.736504599342,
-   "r2": 0.5077412736737406,
+   "rmse": 3625.4384898734284,
+   "mae": 2951.7365045993424,
+   "r2": 0.5077412736737403,
    "n": 20
   },
   "Relative price only (priced rows)": {
@@ -1960,9 +1960,9 @@
    "n": 20
   },
   "Tier 1 (priced rows)": {
-   "rmse": 3633.8007555321788,
-   "mae": 3088.059218367468,
-   "r2": 0.5054678131811468,
+   "rmse": 3633.027090143026,
+   "mae": 3088.542927217821,
+   "r2": 0.5056783705192807,
    "n": 20
   },
   "Tier 2 (priced rows)": {
@@ -1979,13 +1979,13 @@
     "opp_elo",
     "opp_sp"
    ],
-   "rmse": 3236.6395954645077
+   "rmse": 3236.113211587728
   },
   {
    "features": [
     "opp_ranked"
    ],
-   "rmse": 3510.3427320996348
+   "rmse": 3510.342732099634
   },
   {
    "features": [
@@ -1997,13 +1997,13 @@
    "features": [
     "opp_sp"
    ],
-   "rmse": 4376.543195239641
+   "rmse": 4375.894680524327
   },
   {
    "features": [
     "opp_p4"
    ],
-   "rmse": 4391.0023071217975
+   "rmse": 4391.002307121798
   }
  ],
  "tier2_candidates": [
@@ -2019,7 +2019,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3625.438489873428
+   "rmse": 3625.4384898734284
   },
   {
    "features": [
@@ -2029,7 +2029,7 @@
     "rel_log_price"
    ],
    "price_feature": "rel_log_price",
-   "rmse": 3143.2944411376184
+   "rmse": 3142.0275545402187
   },
   {
    "features": [
@@ -2039,7 +2039,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3348.169105898695
+   "rmse": 3348.6974735608346
   }
  ],
  "counts": {
@@ -2066,7 +2066,7 @@
   "2025 Alcorn State: no Elo; imputed 618.0",
   "2025 Alcorn State: no SP+; imputed -46.6",
   "2026 Tennessee Tech: no Elo; imputed 804.0",
-  "2026 Tennessee Tech: no SP+; imputed -39.4",
+  "2026 Tennessee Tech: no SP+; imputed -39.6",
   "2023 Southern Miss: missing attendance filled with 53,855 from https://hailstate.com/news/2023/11/18/football-postgame-notes-mississippi-state-vs-southern-miss",
   "2026 UL Monroe: missing attendance filled with 48,771 from https://hailstate.com/sports/football/stats/2026/ulm/boxscore/27455",
   "2026 Missouri: missing attendance filled with 60,417 from https://static.hailstate.com/custompages/stats/fb/2026/ms0926.PDF",
@@ -2097,7 +2097,7 @@
     {
      "season": 2025,
      "training_n": 13,
-     "rmse": 1153.2303349743324,
+     "rmse": 1153.2303349743315,
      "mae": 980.8264735607944,
      "r2": 0.9486361333102784,
      "n": 7,
@@ -2134,11 +2134,11 @@
     {
      "season": 2025,
      "training_n": 10,
-     "rmse": 1295.9848222199428,
-     "mae": 895.2250813053771,
-     "r2": 0.9351327591475534,
+     "rmse": 1295.9848222199423,
+     "mae": 895.2250813053761,
+     "r2": 0.9351327591475536,
      "n": 7,
-     "bias": -621.7277071404782
+     "bias": -621.7277071404772
     },
     {
      "season": 2026,
@@ -2151,8 +2151,8 @@
     }
    ],
    "metrics": {
-    "rmse": 3396.486795613345,
-    "mae": 2262.928303089841,
+    "rmse": 3396.486795613344,
+    "mae": 2262.9283030898405,
     "r2": 0.5966430283658553,
     "n": 12
    }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "counts": {
   "games": 29,
   "with_attendance": 25,
@@ -13,9 +13,9 @@
    "n": 25
   },
   "Tier 1 (all rows)": {
-   "rmse": 3236.6395954645077,
-   "mae": 2639.5357549092214,
-   "r2": 0.5896704917613202,
+   "rmse": 3236.113211587728,
+   "mae": 2640.2146386714103,
+   "r2": 0.5898039470116394,
    "n": 25
   },
   "Season mean (priced rows)": {
@@ -25,9 +25,9 @@
    "n": 20
   },
   "Price only (priced rows)": {
-   "rmse": 3625.438489873428,
-   "mae": 2951.736504599342,
-   "r2": 0.5077412736737406,
+   "rmse": 3625.4384898734284,
+   "mae": 2951.7365045993424,
+   "r2": 0.5077412736737403,
    "n": 20
   },
   "Relative price only (priced rows)": {
@@ -37,9 +37,9 @@
    "n": 20
   },
   "Tier 1 (priced rows)": {
-   "rmse": 3633.8007555321788,
-   "mae": 3088.059218367468,
-   "r2": 0.5054678131811468,
+   "rmse": 3633.027090143026,
+   "mae": 3088.542927217821,
+   "r2": 0.5056783705192807,
    "n": 20
   },
   "Tier 2 (priced rows)": {
@@ -56,13 +56,13 @@
     "opp_elo",
     "opp_sp"
    ],
-   "rmse": 3236.6395954645077
+   "rmse": 3236.113211587728
   },
   {
    "features": [
     "opp_ranked"
    ],
-   "rmse": 3510.3427320996348
+   "rmse": 3510.342732099634
   },
   {
    "features": [
@@ -74,13 +74,13 @@
    "features": [
     "opp_sp"
    ],
-   "rmse": 4376.543195239641
+   "rmse": 4375.894680524327
   },
   {
    "features": [
     "opp_p4"
    ],
-   "rmse": 4391.0023071217975
+   "rmse": 4391.002307121798
   }
  ],
  "tier2_candidates": [
@@ -96,7 +96,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3625.438489873428
+   "rmse": 3625.4384898734284
   },
   {
    "features": [
@@ -106,7 +106,7 @@
     "rel_log_price"
    ],
    "price_feature": "rel_log_price",
-   "rmse": 3143.2944411376184
+   "rmse": 3142.0275545402187
   },
   {
    "features": [
@@ -116,7 +116,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3348.169105898695
+   "rmse": 3348.6974735608346
   }
  ],
  "tier1_model": {
@@ -125,48 +125,48 @@
    "opp_elo",
    "opp_sp"
   ],
-  "intercept": 66385.00568555518,
+  "intercept": 66393.42099238784,
   "coef": {
-   "opp_ranked": 8926.94392351932,
-   "opp_elo": -11.866529651771629,
-   "opp_sp": 205.0416975000534
+   "opp_ranked": 8926.51699658346,
+   "opp_elo": -11.872010335566168,
+   "opp_sp": 205.0531077121938
   },
   "stderr": {
-   "const": 7862.2483555979325,
-   "opp_ranked": 1928.5478976230302,
-   "opp_elo": 5.543895203020788,
-   "opp_sp": 89.19391316780715
+   "const": 7858.650901807352,
+   "opp_ranked": 1928.0648405919285,
+   "opp_elo": 5.541277790588188,
+   "opp_sp": 89.10874482599348
   },
-  "resid_se": 3125.930806729847,
+  "resid_se": 3125.294983374384,
   "df_resid": 21,
   "n": 25,
   "xtx_inv": [
    [
-    6.3260816868042955,
-    0.6304018094020657,
-    -0.004428605459634403,
-    0.06595451600173519
+    6.322865798567829,
+    0.6299656393205888,
+    -0.004426271211898913,
+    0.06588510641014823
    ],
    [
-    0.6304018094076388,
-    0.3806292313116998,
-    -0.0005337097100084863,
-    0.0033312140660015587
+    0.6299656393270164,
+    0.3805933892439644,
+    -0.0005334024463505937,
+    0.003324330698170046
    ],
    [
-    -0.004428605459636107,
-    -0.0005337097100046839,
-    3.145366834229507e-06,
-    -4.56264673957523e-05
+    -0.00442627121190147,
+    -0.0005334024463463695,
+    3.143676257264162e-06,
+    -4.5577099183468026e-05
    ],
    [
-    0.06595451600167804,
-    0.00333121406593739,
-    -4.562646739569369e-05,
-    0.0008141636617103658
+    0.0658851064100905,
+    0.0033243306980973194,
+    -4.5577099183401185e-05,
+    0.0008129402428469414
    ]
   ],
-  "data_hash": "eaf5071c71e2"
+  "data_hash": "4ec5ad7313bf"
  },
  "tier2_model": {
   "features": [
@@ -186,7 +186,7 @@
   "xtx_inv": [
    [
     0.050087368776561045,
-    -0.0030017804423824908
+    -0.0030017804423824903
    ],
    [
     -0.003001780442382491,
@@ -202,10 +202,10 @@
    "opponent": "SE Louisiana",
    "getin": 8.0,
    "attendance": 50041.0,
-   "tier1_loo": 48445.0,
-   "tier1_lo": 43814.0,
-   "tier1_hi": 53075.0,
-   "tier1_p_sellout": 0.0013357724847458895,
+   "tier1_loo": 48449.0,
+   "tier1_lo": 43819.0,
+   "tier1_hi": 53078.0,
+   "tier1_p_sellout": 0.0013368434709051195,
    "tier2_loo": 49528.0,
    "tier2_lo": 45410.0,
    "tier2_hi": 53645.0,
@@ -217,14 +217,14 @@
    "opponent": "Arizona",
    "getin": 12.0,
    "attendance": 51648.0,
-   "tier1_loo": 52811.0,
-   "tier1_lo": 47782.0,
-   "tier1_hi": 57840.0,
-   "tier1_p_sellout": 0.029380958778507247,
+   "tier1_loo": 52812.0,
+   "tier1_lo": 47785.0,
+   "tier1_hi": 57839.0,
+   "tier1_p_sellout": 0.02935051723147999,
    "tier2_loo": 52169.0,
    "tier2_lo": 48136.0,
    "tier2_hi": 56201.0,
-   "tier2_p_sellout": 0.007160615678698465
+   "tier2_p_sellout": 0.007160615678698454
   },
   {
    "season": 2023,
@@ -232,10 +232,10 @@
    "opponent": "LSU",
    "getin": 31.0,
    "attendance": 60084.0,
-   "tier1_loo": 59018.0,
-   "tier1_lo": 54341.0,
+   "tier1_loo": 59017.0,
+   "tier1_lo": 54342.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.34795741753717024,
+   "tier1_p_sellout": 0.34780626668376907,
    "tier2_loo": 57922.0,
    "tier2_lo": 53852.0,
    "tier2_hi": 60417.0,
@@ -247,10 +247,10 @@
    "opponent": "Alabama",
    "getin": 25.0,
    "attendance": 60111.0,
-   "tier1_loo": 56426.0,
-   "tier1_lo": 52081.0,
+   "tier1_loo": 56423.0,
+   "tier1_lo": 52079.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.1187958633437779,
+   "tier1_p_sellout": 0.11857604919543245,
    "tier2_loo": 56513.0,
    "tier2_lo": 52612.0,
    "tier2_hi": 60414.0,
@@ -262,14 +262,14 @@
    "opponent": "Western Michigan",
    "getin": 6.0,
    "attendance": 47158.0,
-   "tier1_loo": 48418.0,
-   "tier1_lo": 43981.0,
+   "tier1_loo": 48419.0,
+   "tier1_lo": 43984.0,
    "tier1_hi": 52855.0,
-   "tier1_p_sellout": 0.0009272164099576292,
+   "tier1_p_sellout": 0.0009261174747447205,
    "tier2_loo": 47860.0,
    "tier2_lo": 43631.0,
    "tier2_hi": 52088.0,
-   "tier2_p_sellout": 0.0005058979500356261
+   "tier2_p_sellout": 0.0005058979500356279
   },
   {
    "season": 2023,
@@ -279,8 +279,8 @@
    "attendance": 52329.0,
    "tier1_loo": 49067.0,
    "tier1_lo": 44570.0,
-   "tier1_hi": 53565.0,
-   "tier1_p_sellout": 0.0016146726787010322,
+   "tier1_hi": 53564.0,
+   "tier1_p_sellout": 0.001611660722474629,
    "tier2_loo": 50886.0,
    "tier2_lo": 46849.0,
    "tier2_hi": 54923.0,
@@ -292,10 +292,10 @@
    "opponent": "Southern Miss",
    "getin": 19.0,
    "attendance": 53855.0,
-   "tier1_loo": 49027.0,
-   "tier1_lo": 44855.0,
-   "tier1_hi": 53199.0,
-   "tier1_p_sellout": 0.0008572104412433188,
+   "tier1_loo": 49029.0,
+   "tier1_lo": 44857.0,
+   "tier1_hi": 53200.0,
+   "tier1_p_sellout": 0.0008571098936371356,
    "tier2_loo": 55111.0,
    "tier2_lo": 51101.0,
    "tier2_hi": 59120.0,
@@ -307,14 +307,14 @@
    "opponent": "Ole Miss",
    "getin": 63.0,
    "attendance": 60412.0,
-   "tier1_loo": 58929.0,
-   "tier1_lo": 54260.0,
+   "tier1_loo": 58928.0,
+   "tier1_lo": 54261.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.33860095571579674,
+   "tier1_p_sellout": 0.33846412813040466,
    "tier2_loo": 60417.0,
    "tier2_lo": 58930.0,
    "tier2_hi": 60417.0,
-   "tier2_p_sellout": 0.8059611162800233
+   "tier2_p_sellout": 0.8059611162800215
   },
   {
    "season": 2024,
@@ -322,10 +322,10 @@
    "opponent": "Eastern Kentucky",
    "getin": null,
    "attendance": 48724.0,
-   "tier1_loo": 50117.0,
-   "tier1_lo": 45154.0,
-   "tier1_hi": 55081.0,
-   "tier1_p_sellout": 0.006170733269098777,
+   "tier1_loo": 50123.0,
+   "tier1_lo": 45161.0,
+   "tier1_hi": 55086.0,
+   "tier1_p_sellout": 0.006184596527866918,
    "tier2_loo": null,
    "tier2_lo": null,
    "tier2_hi": null,
@@ -338,9 +338,9 @@
    "getin": null,
    "attendance": 47412.0,
    "tier1_loo": 47857.0,
-   "tier1_lo": 43238.0,
-   "tier1_hi": 52476.0,
-   "tier1_p_sellout": 0.0008865836416533446,
+   "tier1_lo": 43239.0,
+   "tier1_hi": 52475.0,
+   "tier1_p_sellout": 0.0008847946562029828,
    "tier2_loo": null,
    "tier2_lo": null,
    "tier2_hi": null,
@@ -353,9 +353,9 @@
    "getin": null,
    "attendance": 49655.0,
    "tier1_loo": 52123.0,
-   "tier1_lo": 47388.0,
-   "tier1_hi": 56857.0,
-   "tier1_p_sellout": 0.015454546941498398,
+   "tier1_lo": 47390.0,
+   "tier1_hi": 56856.0,
+   "tier1_p_sellout": 0.015433389528929984,
    "tier2_loo": null,
    "tier2_lo": null,
    "tier2_hi": null,
@@ -367,10 +367,10 @@
    "opponent": "Texas A&M",
    "getin": 10.0,
    "attendance": 50127.0,
-   "tier1_loo": 58472.0,
-   "tier1_lo": 54752.0,
+   "tier1_loo": 58470.0,
+   "tier1_lo": 54750.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.24813230596962146,
+   "tier1_p_sellout": 0.24786011446137965,
    "tier2_loo": 54124.0,
    "tier2_lo": 50316.0,
    "tier2_hi": 57931.0,
@@ -382,10 +382,10 @@
    "opponent": "Arkansas",
    "getin": null,
    "attendance": 49303.0,
-   "tier1_loo": 51288.0,
-   "tier1_lo": 46678.0,
-   "tier1_hi": 55899.0,
-   "tier1_p_sellout": 0.008127106972050002,
+   "tier1_loo": 51289.0,
+   "tier1_lo": 46679.0,
+   "tier1_hi": 55898.0,
+   "tier1_p_sellout": 0.008116905589113987,
    "tier2_loo": null,
    "tier2_lo": null,
    "tier2_hi": null,
@@ -397,10 +397,10 @@
    "opponent": "Massachusetts",
    "getin": null,
    "attendance": 48617.0,
-   "tier1_loo": 49858.0,
-   "tier1_lo": 45393.0,
-   "tier1_hi": 54323.0,
-   "tier1_p_sellout": 0.002611787179335715,
+   "tier1_loo": 49861.0,
+   "tier1_lo": 45397.0,
+   "tier1_hi": 54325.0,
+   "tier1_p_sellout": 0.00261307217554872,
    "tier2_loo": null,
    "tier2_lo": null,
    "tier2_hi": null,
@@ -412,10 +412,10 @@
    "opponent": "Missouri",
    "getin": 9.0,
    "attendance": 47824.0,
-   "tier1_loo": 49602.0,
+   "tier1_loo": 49601.0,
    "tier1_lo": 44928.0,
-   "tier1_hi": 54275.0,
-   "tier1_p_sellout": 0.003041515296264829,
+   "tier1_hi": 54274.0,
+   "tier1_p_sellout": 0.0030356610851137535,
    "tier2_loo": 53548.0,
    "tier2_lo": 49977.0,
    "tier2_hi": 57119.0,
@@ -427,14 +427,14 @@
    "opponent": "Arizona State",
    "getin": 32.0,
    "attendance": 50808.0,
-   "tier1_loo": 56729.0,
-   "tier1_lo": 52520.0,
+   "tier1_loo": 56728.0,
+   "tier1_lo": 52519.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.12965359395449352,
+   "tier1_p_sellout": 0.1295224631016787,
    "tier2_loo": 51480.0,
    "tier2_lo": 47434.0,
    "tier2_hi": 55525.0,
-   "tier2_p_sellout": 0.004518886523042897
+   "tier2_p_sellout": 0.004518886523042868
   },
   {
    "season": 2025,
@@ -442,10 +442,10 @@
    "opponent": "Alcorn State",
    "getin": 26.0,
    "attendance": 49158.0,
-   "tier1_loo": 49643.0,
-   "tier1_lo": 44562.0,
-   "tier1_hi": 54725.0,
-   "tier1_p_sellout": 0.0054089847367675935,
+   "tier1_loo": 49650.0,
+   "tier1_lo": 44569.0,
+   "tier1_hi": 54730.0,
+   "tier1_p_sellout": 0.005421725783286219,
    "tier2_loo": 50214.0,
    "tier2_lo": 46132.0,
    "tier2_hi": 54295.0,
@@ -457,10 +457,10 @@
    "opponent": "Northern Illinois",
    "getin": 11.0,
    "attendance": 45803.0,
-   "tier1_loo": 45676.0,
-   "tier1_lo": 40468.0,
-   "tier1_hi": 50884.0,
-   "tier1_p_sellout": 0.0006285666604278304,
+   "tier1_loo": 45677.0,
+   "tier1_lo": 40472.0,
+   "tier1_hi": 50882.0,
+   "tier1_p_sellout": 0.0006258919575737764,
    "tier2_loo": 44291.0,
    "tier2_lo": 39751.0,
    "tier2_hi": 48830.0,
@@ -472,14 +472,14 @@
    "opponent": "Tennessee",
    "getin": 95.0,
    "attendance": 60417.0,
-   "tier1_loo": 56161.0,
-   "tier1_lo": 51873.0,
+   "tier1_loo": 56158.0,
+   "tier1_lo": 51872.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.10158951026203676,
+   "tier1_p_sellout": 0.10141990894498693,
    "tier2_loo": 58070.0,
    "tier2_lo": 54002.0,
    "tier2_hi": 60417.0,
-   "tier2_p_sellout": 0.2261763287542081
+   "tier2_p_sellout": 0.22617632875420807
   },
   {
    "season": 2025,
@@ -487,10 +487,10 @@
    "opponent": "Texas",
    "getin": 48.0,
    "attendance": 52680.0,
-   "tier1_loo": 56056.0,
-   "tier1_lo": 51574.0,
+   "tier1_loo": 56054.0,
+   "tier1_lo": 51572.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.10598872982061575,
+   "tier1_p_sellout": 0.10582870637047449,
    "tier2_loo": 54068.0,
    "tier2_lo": 50072.0,
    "tier2_hi": 58064.0,
@@ -502,10 +502,10 @@
    "opponent": "Georgia",
    "getin": 45.0,
    "attendance": 53017.0,
-   "tier1_loo": 56779.0,
-   "tier1_lo": 52387.0,
+   "tier1_loo": 56777.0,
+   "tier1_lo": 52385.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.1427170964557119,
+   "tier1_p_sellout": 0.1425009607238901,
    "tier2_loo": 53621.0,
    "tier2_lo": 49605.0,
    "tier2_hi": 57637.0,
@@ -517,10 +517,10 @@
    "opponent": "Ole Miss",
    "getin": 133.0,
    "attendance": 60417.0,
-   "tier1_loo": 56604.0,
-   "tier1_lo": 52273.0,
+   "tier1_loo": 56601.0,
+   "tier1_lo": 52271.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.12846619861605862,
+   "tier1_p_sellout": 0.1282371332177987,
    "tier2_loo": 60417.0,
    "tier2_lo": 56155.0,
    "tier2_hi": 60417.0,
@@ -532,10 +532,10 @@
    "opponent": "UL Monroe",
    "getin": 30.0,
    "attendance": 48771.0,
-   "tier1_loo": 47395.0,
-   "tier1_lo": 42852.0,
-   "tier1_hi": 51938.0,
-   "tier1_p_sellout": 0.0005624383683213013,
+   "tier1_loo": 47372.0,
+   "tier1_lo": 42827.0,
+   "tier1_hi": 51916.0,
+   "tier1_p_sellout": 0.000555167050403106,
    "tier2_loo": 50772.0,
    "tier2_lo": 46748.0,
    "tier2_hi": 54797.0,
@@ -547,10 +547,10 @@
    "opponent": "Missouri",
    "getin": 39.0,
    "attendance": 60417.0,
-   "tier1_loo": 57040.0,
-   "tier1_lo": 52669.0,
+   "tier1_loo": 57016.0,
+   "tier1_lo": 52648.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.1590204181322273,
+   "tier1_p_sellout": 0.15721691963171752,
    "tier2_loo": 51798.0,
    "tier2_lo": 48883.0,
    "tier2_hi": 54713.0,
@@ -562,10 +562,10 @@
    "opponent": "Alabama",
    "getin": 128.0,
    "attendance": 60417.0,
-   "tier1_loo": 56923.0,
-   "tier1_lo": 52579.0,
+   "tier1_loo": 56965.0,
+   "tier1_lo": 52619.0,
    "tier1_hi": 60417.0,
-   "tier1_p_sellout": 0.14961202123014244,
+   "tier1_p_sellout": 0.15259713049333265,
    "tier2_loo": 59683.0,
    "tier2_lo": 55456.0,
    "tier2_hi": 60417.0,
@@ -596,7 +596,7 @@
     {
      "season": 2025,
      "training_n": 13,
-     "rmse": 1153.2303349743324,
+     "rmse": 1153.2303349743315,
      "mae": 980.8264735607944,
      "r2": 0.9486361333102784,
      "n": 7,
@@ -633,11 +633,11 @@
     {
      "season": 2025,
      "training_n": 10,
-     "rmse": 1295.9848222199428,
-     "mae": 895.2250813053771,
-     "r2": 0.9351327591475534,
+     "rmse": 1295.9848222199423,
+     "mae": 895.2250813053761,
+     "r2": 0.9351327591475536,
      "n": 7,
-     "bias": -621.7277071404782
+     "bias": -621.7277071404772
     },
     {
      "season": 2026,
@@ -650,8 +650,8 @@
     }
    ],
    "metrics": {
-    "rmse": 3396.486795613345,
-    "mae": 2262.928303089841,
+    "rmse": 3396.486795613344,
+    "mae": 2262.9283030898405,
     "r2": 0.5966430283658553,
     "n": 12
    }
@@ -707,7 +707,7 @@
   "2025 Alcorn State: no Elo; imputed 618.0",
   "2025 Alcorn State: no SP+; imputed -46.6",
   "2026 Tennessee Tech: no Elo; imputed 804.0",
-  "2026 Tennessee Tech: no SP+; imputed -39.4",
+  "2026 Tennessee Tech: no SP+; imputed -39.6",
   "2023 Southern Miss: missing attendance filled with 53,855 from https://hailstate.com/news/2023/11/18/football-postgame-notes-mississippi-state-vs-southern-miss",
   "2026 UL Monroe: missing attendance filled with 48,771 from https://hailstate.com/sports/football/stats/2026/ulm/boxscore/27455",
   "2026 Missouri: missing attendance filled with 60,417 from https://static.hailstate.com/custompages/stats/fb/2026/ms0926.PDF",
