@@ -5,8 +5,8 @@
  "venue": "Davis Wade Stadium",
  "capacity": 60417,
  "interval": 0.8,
- "generated": "2026-12-08",
- "trained": "2026-12-08",
+ "generated": "2026-12-11",
+ "trained": "2026-12-11",
  "seasons": [
   2023,
   2024,
@@ -112,7 +112,7 @@
     "pred": 52169,
     "lo": 48136,
     "hi": 56201,
-    "p_sellout": 0.007160615678698454
+    "p_sellout": 0.007160615678698465
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -187,8 +187,8 @@
       "value": 0.7193143900079262,
       "display": "$31, 2.1\u00d7 the season median",
       "mean_display": "0.99\u00d7 the season reference",
-      "contribution": 4479.116551904644,
-      "weight": 6165.034560153072
+      "contribution": 4479.1165519046435,
+      "weight": 6165.034560153071
      }
     ],
     "total": 57921.74813085201,
@@ -286,7 +286,7 @@
     "pred": 47860,
     "lo": 43631,
     "hi": 52088,
-    "p_sellout": 0.0005058979500356279
+    "p_sellout": 0.0005058979500356261
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -462,7 +462,7 @@
     "pred": 60417,
     "lo": 58930,
     "hi": 60417,
-    "p_sellout": 0.8059611162800215
+    "p_sellout": 0.8059611162800233
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -479,11 +479,11 @@
       "value": 1.4284619119143125,
       "display": "$63, 4.2\u00d7 the season median",
       "mean_display": "0.96\u00d7 the season reference",
-      "contribution": 9934.542710734142,
-      "weight": 6744.39800979058
+      "contribution": 9934.542710734155,
+      "weight": 6744.398009790588
      }
     ],
-    "total": 63359.911131786765,
+    "total": 63359.91113178678,
     "capped": true
    },
    "notes": []
@@ -520,7 +520,7 @@
     "pred": 50123,
     "lo": 45161,
     "hi": 55086,
-    "p_sellout": 0.006184596527866918
+    "p_sellout": 0.006184596527880371
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -529,7 +529,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52936.70833332716,
+    "baseline": 52936.708333327406,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -537,8 +537,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4177.891174174148,
-      "weight": 9115.398925470869
+      "contribution": -4177.891174174108,
+      "weight": 9115.398925470781
      },
      {
       "feature": "opp_elo",
@@ -546,8 +546,8 @@
       "value": 660.0,
       "display": "660",
       "mean_display": "1,539",
-      "contribution": 10922.92141754633,
-      "weight": -12.420055622358078
+      "contribution": 10922.92141754558,
+      "weight": -12.420055622357225
      },
      {
       "feature": "opp_sp",
@@ -555,11 +555,11 @@
       "value": -43.0,
       "display": "-43.0",
       "mean_display": "+3.3",
-      "contribution": -9558.341639787659,
-      "weight": 206.23950315104184
+      "contribution": -9558.341639787765,
+      "weight": 206.23950315104412
      }
     ],
-    "total": 50123.39693691168,
+    "total": 50123.396936911115,
     "capped": false
    },
    "notes": [
@@ -599,7 +599,7 @@
     "pred": 47857,
     "lo": 43239,
     "hi": 52475,
-    "p_sellout": 0.0008847946562029828
+    "p_sellout": 0.0008847946562027172
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -608,7 +608,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52991.374999999185,
+    "baseline": 52991.374999999214,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -616,8 +616,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4052.2870267132794,
-      "weight": 8841.353512828973
+      "contribution": -4052.2870267132225,
+      "weight": 8841.35351282885
      },
      {
       "feature": "opp_elo",
@@ -625,8 +625,8 @@
       "value": 1524.0,
       "display": "1,524",
       "mean_display": "1,503",
-      "contribution": -239.49273373139894,
-      "weight": -11.658875475767857
+      "contribution": -239.4927337313969,
+      "weight": -11.658875475767758
      },
      {
       "feature": "opp_sp",
@@ -634,11 +634,11 @@
       "value": -2.5,
       "display": "-2.5",
       "mean_display": "+1.7",
-      "contribution": -842.2971787418342,
-      "weight": 202.55643576957937
+      "contribution": -842.2971787418322,
+      "weight": 202.5564357695789
      }
     ],
-    "total": 47857.298060812675,
+    "total": 47857.29806081276,
     "capped": false
    },
    "notes": []
@@ -675,7 +675,7 @@
     "pred": 52123,
     "lo": 47390,
     "hi": 56856,
-    "p_sellout": 0.015433389528929984
+    "p_sellout": 0.015433389528928495
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -684,7 +684,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52897.916666667064,
+    "baseline": 52897.91666666714,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -692,8 +692,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -3959.82355655061,
-      "weight": 8639.61503247406
+      "contribution": -3959.823556550637,
+      "weight": 8639.615032474117
      },
      {
       "feature": "opp_elo",
@@ -701,8 +701,8 @@
       "value": 1485.0,
       "display": "1,485",
       "mean_display": "1,505",
-      "contribution": 257.6032496137955,
-      "weight": -12.826717823093603
+      "contribution": 257.60324961380263,
+      "weight": -12.826717823093954
      },
      {
       "feature": "opp_sp",
@@ -710,11 +710,11 @@
       "value": 13.8,
       "display": "+13.8",
       "mean_display": "+1.0",
-      "contribution": 2927.039139411814,
-      "weight": 228.30334529048923
+      "contribution": 2927.0391394118087,
+      "weight": 228.30334529048878
      }
     ],
-    "total": 52122.735499142065,
+    "total": 52122.73549914211,
     "capped": false
    },
    "notes": []
@@ -811,7 +811,7 @@
     "pred": 51289,
     "lo": 46679,
     "hi": 55898,
-    "p_sellout": 0.008116905589113987
+    "p_sellout": 0.008116905589103213
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -820,7 +820,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52912.58333332565,
+    "baseline": 52912.583333325805,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -828,8 +828,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -3974.6115626181995,
-      "weight": 8671.879772985163
+      "contribution": -3974.6115626184796,
+      "weight": 8671.879772985774
      },
      {
       "feature": "opp_elo",
@@ -837,8 +837,8 @@
       "value": 1490.0,
       "display": "1,490",
       "mean_display": "1,505",
-      "contribution": 183.7896654091051,
-      "weight": -12.355607758595301
+      "contribution": 183.78966540911478,
+      "weight": -12.355607758595951
      },
      {
       "feature": "opp_sp",
@@ -846,11 +846,11 @@
       "value": 11.0,
       "display": "+11.0",
       "mean_display": "+1.1",
-      "contribution": 2166.9250541046704,
-      "weight": 218.7892355848216
+      "contribution": 2166.9250541046454,
+      "weight": 218.78923558481904
      }
     ],
-    "total": 51288.686490221226,
+    "total": 51288.68649022109,
     "capped": false
    },
    "notes": []
@@ -887,7 +887,7 @@
     "pred": 49861,
     "lo": 45397,
     "hi": 54325,
-    "p_sellout": 0.00261307217554872
+    "p_sellout": 0.0026130721755480576
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -896,7 +896,7 @@
    "inside": true,
    "sellout": false,
    "breakdown": {
-    "baseline": 52941.16666666485,
+    "baseline": 52941.16666666497,
     "terms": [
      {
       "feature": "opp_ranked",
@@ -904,8 +904,8 @@
       "value": 0.0,
       "display": "Unranked",
       "mean_display": "46% of games ranked",
-      "contribution": -4097.264527390385,
-      "weight": 8939.486241579023
+      "contribution": -4097.264527390152,
+      "weight": 8939.486241578514
      },
      {
       "feature": "opp_elo",
@@ -913,8 +913,8 @@
       "value": 1025.0,
       "display": "1,025",
       "mean_display": "1,524",
-      "contribution": 6054.958676772373,
-      "weight": -12.128109517821478
+      "contribution": 6054.958676772029,
+      "weight": -12.12810951782079
      },
      {
       "feature": "opp_sp",
@@ -922,11 +922,11 @@
       "value": -21.9,
       "display": "-21.9",
       "mean_display": "+2.5",
-      "contribution": -5037.84308799886,
-      "weight": 206.75142632006265
+      "contribution": -5037.843087998886,
+      "weight": 206.75142632006373
      }
     ],
-    "total": 49861.017728047984,
+    "total": 49861.01772804796,
     "capped": false
    },
    "notes": []
@@ -1023,7 +1023,7 @@
     "pred": 51480,
     "lo": 47434,
     "hi": 55525,
-    "p_sellout": 0.004518886523042868
+    "p_sellout": 0.004518886523042897
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -1040,8 +1040,8 @@
       "value": -0.3409265869705931,
       "display": "$32, 71% of the season median",
       "mean_display": "1.05\u00d7 the season reference",
-      "contribution": -2451.2976935142315,
-      "weight": 6293.324106309935
+      "contribution": -2451.2976935142306,
+      "weight": 6293.324106309933
      }
     ],
     "total": 51479.54441174897,
@@ -1159,11 +1159,11 @@
       "value": -1.408767216971949,
       "display": "$11, 24% of the season median",
       "mean_display": "1.11\u00d7 the season reference",
-      "contribution": -9903.465928073321,
-      "weight": 6543.202000337205
+      "contribution": -9903.465928073323,
+      "weight": 6543.202000337206
      }
     ],
-    "total": 44290.797229821444,
+    "total": 44290.79722982144,
     "capped": false
    },
    "notes": []
@@ -1200,7 +1200,7 @@
     "pred": 58070,
     "lo": 54002,
     "hi": 60417,
-    "p_sellout": 0.22617632875420807
+    "p_sellout": 0.2261763287542081
    },
    "forecast_kind": "retrospective",
    "forecast_recorded_at": null,
@@ -1786,7 +1786,7 @@
     "pred": 46649,
     "lo": 42519,
     "hi": 50779,
-    "p_sellout": 0.00015982085688833757
+    "p_sellout": 0.0001598208568883368
    },
    "forecast_kind": "current",
    "forecast_recorded_at": null,
@@ -1833,19 +1833,19 @@
     "opp_elo",
     "opp_sp"
    ],
-   "intercept": 66393.42099238784,
+   "intercept": 66393.42099238749,
    "coef": {
-    "opp_ranked": 8926.51699658346,
-    "opp_elo": -11.872010335566168,
-    "opp_sp": 205.0531077121938
+    "opp_ranked": 8926.516996583623,
+    "opp_elo": -11.872010335565676,
+    "opp_sp": 205.05310771219683
    },
    "stderr": {
-    "const": 7858.650901807352,
-    "opp_ranked": 1928.0648405919285,
-    "opp_elo": 5.541277790588188,
-    "opp_sp": 89.10874482599348
+    "const": 7858.650901807328,
+    "opp_ranked": 1928.0648405919655,
+    "opp_elo": 5.541277790588134,
+    "opp_sp": 89.10874482599371
    },
-   "resid_se": 3125.294983374384,
+   "resid_se": 3125.294983374385,
    "df_resid": 21,
    "n": 25,
    "means": {
@@ -1868,11 +1868,11 @@
     ]
    },
    "swing": {
-    "opp_ranked": 8926.51699658346,
-    "opp_elo": -16608.94245945707,
-    "opp_sp": 14497.254715252102
+    "opp_ranked": 8926.516996583623,
+    "opp_elo": -16608.942459456382,
+    "opp_sp": 14497.254715252317
    },
-   "baseline": 52768.20000000568,
+   "baseline": 52768.200000006145,
    "labels": {
     "opp_ranked": "Opponent ranked in the AP Top 25",
     "opp_elo": "Opponent Elo rating",
@@ -1936,9 +1936,9 @@
    "n": 25
   },
   "Tier 1 (all rows)": {
-   "rmse": 3236.113211587728,
-   "mae": 2640.2146386714103,
-   "r2": 0.5898039470116394,
+   "rmse": 3236.1132115876503,
+   "mae": 2640.2146386712593,
+   "r2": 0.5898039470116591,
    "n": 25
   },
   "Season mean (priced rows)": {
@@ -1948,9 +1948,9 @@
    "n": 20
   },
   "Price only (priced rows)": {
-   "rmse": 3625.4384898734284,
-   "mae": 2951.7365045993424,
-   "r2": 0.5077412736737403,
+   "rmse": 3625.438489873428,
+   "mae": 2951.736504599342,
+   "r2": 0.5077412736737406,
    "n": 20
   },
   "Relative price only (priced rows)": {
@@ -1960,9 +1960,9 @@
    "n": 20
   },
   "Tier 1 (priced rows)": {
-   "rmse": 3633.027090143026,
-   "mae": 3088.542927217821,
-   "r2": 0.5056783705192807,
+   "rmse": 3633.027090142871,
+   "mae": 3088.542927217528,
+   "r2": 0.5056783705193226,
    "n": 20
   },
   "Tier 2 (priced rows)": {
@@ -1979,13 +1979,13 @@
     "opp_elo",
     "opp_sp"
    ],
-   "rmse": 3236.113211587728
+   "rmse": 3236.1132115876503
   },
   {
    "features": [
     "opp_ranked"
    ],
-   "rmse": 3510.342732099634
+   "rmse": 3510.3427320996348
   },
   {
    "features": [
@@ -2003,7 +2003,7 @@
    "features": [
     "opp_p4"
    ],
-   "rmse": 4391.002307121798
+   "rmse": 4391.0023071217975
   }
  ],
  "tier2_candidates": [
@@ -2019,7 +2019,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3625.4384898734284
+   "rmse": 3625.438489873428
   },
   {
    "features": [
@@ -2029,7 +2029,7 @@
     "rel_log_price"
    ],
    "price_feature": "rel_log_price",
-   "rmse": 3142.0275545402187
+   "rmse": 3142.027554540154
   },
   {
    "features": [
@@ -2039,7 +2039,7 @@
     "log_getin"
    ],
    "price_feature": "log_getin",
-   "rmse": 3348.6974735608346
+   "rmse": 3348.697473561255
   }
  ],
  "counts": {
@@ -2097,7 +2097,7 @@
     {
      "season": 2025,
      "training_n": 13,
-     "rmse": 1153.2303349743315,
+     "rmse": 1153.2303349743324,
      "mae": 980.8264735607944,
      "r2": 0.9486361333102784,
      "n": 7,
@@ -2134,11 +2134,11 @@
     {
      "season": 2025,
      "training_n": 10,
-     "rmse": 1295.9848222199423,
-     "mae": 895.2250813053761,
-     "r2": 0.9351327591475536,
+     "rmse": 1295.9848222199428,
+     "mae": 895.2250813053771,
+     "r2": 0.9351327591475534,
      "n": 7,
-     "bias": -621.7277071404772
+     "bias": -621.7277071404782
     },
     {
      "season": 2026,
@@ -2151,8 +2151,8 @@
     }
    ],
    "metrics": {
-    "rmse": 3396.486795613344,
-    "mae": 2262.9283030898405,
+    "rmse": 3396.486795613345,
+    "mae": 2262.928303089841,
     "r2": 0.5966430283658553,
     "n": 12
    }
